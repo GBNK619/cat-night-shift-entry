@@ -16,3 +16,5 @@
   rect/ellipse/circle/line/arc/polygon helpers. Flat colour areas compress
   far below the 1 MiB cap.
 - Output: `entry.png` 1024×1024 into `MAKEFUN_OUTPUT_DIR` or `/output`.
+
+Validated locally before submission.
